@@ -44,7 +44,7 @@ export const Footer = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
                         {/* CTA Section - 4 columns */}
                         <div className="lg:col-span-4">
-                            <h3 className="text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white font-serif mb-6 leading-tight">
+                            <h3 className="text-3xl lg:text-5xl font-bold text-slate-900 dark:text-white font-serif mb-6 leading-tight">
                                 Your Health,<br />Our Priority
                             </h3>
                             <p className="text-slate-600 dark:text-slate-400 font-sans text-sm mb-8 leading-relaxed">

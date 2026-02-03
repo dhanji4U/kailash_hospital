@@ -6,7 +6,7 @@ export const CTA = () => {
     return (
         <section className="py-24 px-6 lg:px-8 bg-muted">
             <div className="max-w-7xl mx-auto">
-                <div className="relative rounded-[40px] overflow-hidden bg-slate-900 px-6 py-20 text-center sm:px-12 sm:py-28 lg:px-16">
+                <div className="relative rounded-[24px] lg:rounded-[40px] overflow-hidden bg-slate-900 px-6 py-12 sm:px-12 sm:py-20 lg:px-16 lg:py-28 text-center">
                     {/* Background Pattern */}
                     <div className="absolute inset-0 opacity-10 bg-cta-pattern" />
                     <div className="relative mx-auto max-w-2xl flex flex-col items-center">

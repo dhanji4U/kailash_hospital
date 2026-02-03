@@ -123,6 +123,7 @@ export const Testimonials = () => {
                         <button
                             onClick={handlePrev}
                             className="w-12 h-12 rounded-full border border-slate-600 bg-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-slate-400 hover:bg-slate-700 transition-all duration-300"
+                            aria-label="Previous testimonial"
                         >
                             <ArrowLeft size={20} />
                         </button>
@@ -137,6 +138,7 @@ export const Testimonials = () => {
                                     }}
                                     className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${index === currentIndex ? "bg-white w-8" : "bg-slate-600 hover:bg-slate-500"
                                         }`}
+                                    aria-label={`Go to testimonial ${index + 1}`}
                                 />
                             ))}
                         </div>
@@ -144,6 +146,7 @@ export const Testimonials = () => {
                         <button
                             onClick={handleNext}
                             className="w-12 h-12 rounded-full bg-white text-slate-900 flex items-center justify-center hover:bg-slate-100 transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105"
+                            aria-label="Next testimonial"
                         >
                             <ArrowRight size={20} />
                         </button>

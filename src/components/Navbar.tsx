@@ -99,7 +99,7 @@ export const Navbar = () => {
                         animate={{ opacity: 1, height: "auto" }}
                         exit={{ opacity: 0, height: 0 }}
                         transition={{ duration: 0.3, ease: "easeInOut" }}
-                        className="lg:hidden bg-background border-t border-border overflow-hidden"
+                        className="lg:hidden bg-background/95 backdrop-blur-md border-t border-border overflow-hidden"
                     >
                         <div className="px-6 py-6 space-y-4">
                             {navigationLinks.map((link) => (

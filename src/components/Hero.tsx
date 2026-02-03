@@ -48,7 +48,7 @@ export const Hero = () => {
                             </div>
                         </div>
 
-                        <h1 className="text-5xl lg:text-6xl font-bold tracking-tight text-primary mb-8 font-serif leading-[1.1]">
+                        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-primary mb-6 lg:mb-8 font-serif leading-[1.1]">
                             World-Class Healthcare at <span className="relative inline-block px-2 my-2">
                                 <span className="relative z-10">Kailash</span>
                                 <span className="absolute inset-0 bg-secondary z-0 rounded-lg transform -rotate-1"></span>
@@ -88,7 +88,7 @@ export const Hero = () => {
                         initial={{ opacity: 0, scale: 0.95 }}
                         animate={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 0.8, delay: 0.2 }}
-                        className="relative h-[600px] lg:h-[750px] w-full"
+                        className="relative h-[500px] lg:h-[750px] w-full mt-12 lg:mt-0"
                     >
                         {/* Background Shape */}
                         <div className="absolute top-0 right-0 w-[90%] h-full bg-primary rounded-[40px] overflow-hidden z-0">
@@ -107,10 +107,10 @@ export const Hero = () => {
                             initial={{ opacity: 0, x: -20 }}
                             animate={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.6, delay: 0.8 }}
-                            className="absolute bottom-32 left-0 bg-card p-4 rounded-2xl shadow-xl max-w-[240px] border border-border"
+                            className="absolute bottom-24 lg:bottom-32 left-4 lg:left-0 bg-card p-4 rounded-2xl shadow-xl max-w-[200px] lg:max-w-[240px] border border-border z-20"
                         >
                             <div className="flex items-center gap-3">
-                                <div className="w-10 h-10 bg-muted rounded-full overflow-hidden relative">
+                                <div className="w-10 h-10 bg-muted rounded-full overflow-hidden relative shrink-0">
                                     <Image
                                         src="/images/doctor-1.png"
                                         alt="Doctor"
@@ -133,9 +133,9 @@ export const Hero = () => {
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.6, delay: 1.0 }}
-                            className="absolute bottom-10 left-12 bg-card p-3 rounded-xl shadow-lg flex items-center gap-3 border border-border"
+                            className="absolute bottom-6 lg:bottom-10 right-4 lg:right-12 bg-card p-3 rounded-xl shadow-lg flex items-center gap-3 border border-border z-20"
                         >
-                            <div className="w-8 h-8 bg-secondary rounded-full flex items-center justify-center text-primary">
+                            <div className="w-8 h-8 bg-secondary rounded-full flex items-center justify-center text-primary shrink-0">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                                     <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
                                     <polyline points="22 4 12 14.01 9 11.01"></polyline>

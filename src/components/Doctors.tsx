@@ -62,12 +62,14 @@ export const Doctors = () => {
                             <button
                                 onClick={handlePrev}
                                 className="w-12 h-12 rounded-full border border-slate-300 dark:border-slate-600 flex items-center justify-center hover:bg-white dark:hover:bg-slate-700 transition-colors text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
+                                aria-label="Previous doctor"
                             >
                                 <ArrowLeft size={20} />
                             </button>
                             <button
                                 onClick={handleNext}
                                 className="w-12 h-12 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 flex items-center justify-center hover:bg-slate-800 dark:hover:bg-slate-100 transition-colors"
+                                aria-label="Next doctor"
                             >
                                 <ArrowRight size={20} />
                             </button>
@@ -85,7 +87,7 @@ export const Doctors = () => {
                             {doctors.map((doctor, index) => (
                                 <motion.div
                                     key={index}
-                                    className="group min-w-[calc(50%-12px)]"
+                                    className="group min-w-[85%] sm:min-w-[calc(50%-12px)]"
                                 >
                                     <div className="bg-slate-900 rounded-2xl overflow-hidden aspect-4/5 relative mb-4">
                                         <div className="absolute inset-0 bg-dot-pattern z-0 opacity-30" />
